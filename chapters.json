@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "name": "Animals",
+      "icon": "🐾",
+      "theme_color": [0.2, 0.7, 0.3],
+      "levels": [
+        { "words": ["CAT", "DOG", "BIRD", "FISH", "LION", "BEAR", "FROG", "DUCK", "WOLF", "DEER"] },
+        { "words": ["COW", "HEN", "PIG", "APE", "EEL", "BAT", "BEE", "ANT", "OWL", "FOX"] },
+        { "words": ["CRAB", "MOLE", "GOAT", "PONY", "WORM", "MOTH", "CROW", "SWAN", "HARE", "GULL"] },
+        { "words": ["SHARK", "EAGLE", "RHINO", "HIPPO", "COBRA", "HYENA", "OTTER", "SKUNK", "RAVEN", "GECKO"] },
+        { "words": ["HORSE", "LLAMA", "KOALA", "PANDA", "MOOSE", "BISON", "VIPER", "FINCH", "QUAIL", "SNAIL"] },
+        { "words": ["RABBIT", "PARROT", "JAGUAR", "TURTLE", "LIZARD", "TOUCAN", "FALCON", "DONKEY", "BADGER", "SALMON"] },
+        { "words": ["PENGUIN", "PANTHER", "GIRAFFE", "GORILLA", "LEOPARD", "LOBSTER", "HAMSTER", "PELICAN", "SPARROW", "OCTOPUS"] },
+        { "words": ["ELEPHANT", "FLAMINGO", "KANGAROO", "SQUIRREL", "HEDGEHOG", "PLATYPUS", "CROCODILE", "BUTTERFLY", "DRAGONFLY", "STARFISH"] },
+        { "words": ["CAT", "DOG", "EAGLE", "SHARK", "PANDA", "RABBIT", "TURTLE", "PENGUIN", "GIRAFFE", "ELEPHANT"] },
+        { "words": ["FOX", "OWL", "BEAR", "LION", "HORSE", "FALCON", "JAGUAR", "GORILLA", "DOLPHIN", "KANGAROO"] }
+      ]
+    },
+    {
+      "name": "Food",
+      "icon": "🍔",
+      "theme_color": [0.9, 0.5, 0.1],
+      "levels": [
+        { "words": ["PIE", "EGG", "HAM", "YAM", "NUT", "FIG", "OAT", "RYE", "PEA", "COD"] },
+        { "words": ["CAKE", "MILK", "RICE", "CORN", "PLUM", "LIME", "PEAR", "BEEF", "TUNA", "KALE"] },
+        { "words": ["APPLE", "PASTA", "BREAD", "SALAD", "GRAPE", "MELON", "LEMON", "CREAM", "BACON", "PIZZA"] },
+        { "words": ["BANANA", "MANGO", "POTATO", "CARROT", "TOMATO", "CHERRY", "COOKIE", "WAFFLE", "NOODLE", "BUTTER"] },
+        { "words": ["ORANGE", "GARLIC", "ONION", "PEPPER", "SHRIMP", "ALMOND", "CASHEW", "PAPAYA", "WALNUT", "TURNIP"] },
+        { "words": ["AVOCADO", "BROCCOLI", "SPINACH", "PUMPKIN", "LOBSTER", "PEACHES", "APRICOT", "SAUSAGE", "MUSTARD", "KETCHUP"] },
+        { "words": ["BLUEBERRY", "PINEAPPLE", "MUSHROOM", "EGGPLANT", "ZUCCHINI", "ASPARAGUS", "CHOCOLATE", "CINNAMON", "COCONUT", "CUCUMBER"] },
+        { "words": ["WATERMELON", "STRAWBERRY", "CANTALOUPE", "GRAPEFRUIT", "ARTICHOKE", "CAULIFLOWER", "RASPBERRIES", "BLACKBERRY", "TANGERINE", "CLEMENTINE"] },
+        { "words": ["PIE", "CAKE", "PIZZA", "PASTA", "APPLE", "MANGO", "BANANA", "AVOCADO", "BLUEBERRY", "PINEAPPLE"] },
+        { "words": ["EGG", "RICE", "BREAD", "SALAD", "GRAPE", "POTATO", "CARROT", "BROCCOLI", "MUSHROOM", "STRAWBERRY"] }
+      ]
+    }
+  ]
+}
