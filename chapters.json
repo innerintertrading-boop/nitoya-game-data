@@ -1,10 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "chapters": [
     {
       "name": "Animals",
       "icon": "🐾",
       "theme_color": [0.2, 0.7, 0.3],
+      "unlock_cost": 0,
       "levels": [
         { "words": ["CAT", "DOG", "BIRD", "FISH", "LION", "BEAR", "FROG", "DUCK", "WOLF", "DEER"] },
         { "words": ["COW", "HEN", "PIG", "APE", "EEL", "BAT", "BEE", "ANT", "OWL", "FOX"] },
@@ -22,6 +23,7 @@
       "name": "Food",
       "icon": "🍔",
       "theme_color": [0.9, 0.5, 0.1],
+      "unlock_cost": 0,
       "levels": [
         { "words": ["PIE", "EGG", "HAM", "YAM", "NUT", "FIG", "OAT", "RYE", "PEA", "COD"] },
         { "words": ["CAKE", "MILK", "RICE", "CORN", "PLUM", "LIME", "PEAR", "BEEF", "TUNA", "KALE"] },
@@ -33,6 +35,96 @@
         { "words": ["WATERMELON", "STRAWBERRY", "CANTALOUPE", "GRAPEFRUIT", "ARTICHOKE", "CAULIFLOWER", "RASPBERRIES", "BLACKBERRY", "TANGERINE", "CLEMENTINE"] },
         { "words": ["PIE", "CAKE", "PIZZA", "PASTA", "APPLE", "MANGO", "BANANA", "AVOCADO", "BLUEBERRY", "PINEAPPLE"] },
         { "words": ["EGG", "RICE", "BREAD", "SALAD", "GRAPE", "POTATO", "CARROT", "BROCCOLI", "MUSHROOM", "STRAWBERRY"] }
+      ]
+    },
+    {
+      "name": "Sports",
+      "icon": "⚽",
+      "theme_color": [0.2, 0.5, 0.9],
+      "unlock_cost": 100,
+      "levels": [
+        { "words": ["BAT", "NET", "RUN", "WIN", "GYM", "SKI", "HIT", "CUP", "PIN", "SET"] },
+        { "words": ["BALL", "GOAL", "GOLF", "KICK", "JUMP", "SWIM", "RACE", "TEAM", "DIVE", "SURF"] },
+        { "words": ["COURT", "MATCH", "MEDAL", "SCORE", "SERVE", "TRACK", "COACH", "ARENA", "CATCH", "BLOCK"] },
+        { "words": ["BOXING", "HOCKEY", "SOCCER", "TENNIS", "KARATE", "ROWING", "SPRINT", "TACKLE", "TROPHY", "JERSEY"] },
+        { "words": ["PITCHER", "ARCHERY", "BOWLING", "CRICKET", "CYCLING", "FENCING", "HURDLES", "ATHLETE", "DEFENSE", "STADIUM"] },
+        { "words": ["BAT", "GOAL", "COACH", "BOXING", "TENNIS", "MEDAL", "SOCCER", "CRICKET", "ARCHERY", "MARATHON"] },
+        { "words": ["RUN", "SWIM", "TRACK", "SERVE", "SPRINT", "KARATE", "HURDLES", "CYCLING", "STADIUM", "TRIATHLON"] },
+        { "words": ["NET", "KICK", "MATCH", "SCORE", "HOCKEY", "TACKLE", "BOWLING", "DEFENSE", "PITCHER", "WRESTLING"] },
+        { "words": ["GYM", "RACE", "COURT", "ARENA", "TROPHY", "JERSEY", "ROWING", "FENCING", "ATHLETE", "VOLLEYBALL"] },
+        { "words": ["SKI", "DIVE", "CATCH", "BLOCK", "RUGBY", "RELAY", "JAVELIN", "SAILING", "SURFING", "MARATHON"] }
+      ]
+    },
+    {
+      "name": "Nature",
+      "icon": "🌿",
+      "theme_color": [0.15, 0.55, 0.3],
+      "unlock_cost": 100,
+      "levels": [
+        { "words": ["DEW", "FOG", "ICE", "OAK", "SUN", "SKY", "BUD", "ELM", "FIR", "BAY"] },
+        { "words": ["LAKE", "LEAF", "MOON", "RAIN", "ROCK", "SAND", "SNOW", "TREE", "VINE", "WAVE"] },
+        { "words": ["BEACH", "CLOUD", "CREEK", "EARTH", "FIELD", "FROST", "OCEAN", "PLANT", "RIVER", "STORM"] },
+        { "words": ["BAMBOO", "CANYON", "DESERT", "FLOWER", "FOREST", "GARDEN", "ISLAND", "JUNGLE", "MEADOW", "STREAM"] },
+        { "words": ["BLOSSOM", "BOULDER", "CRYSTAL", "GLACIER", "HABITAT", "ICEBERG", "RAINBOW", "REDWOOD", "TORNADO", "VOLCANO"] },
+        { "words": ["DEW", "LAKE", "CLOUD", "DESERT", "FOREST", "BAMBOO", "CRYSTAL", "GLACIER", "RAINBOW", "WATERFALL"] },
+        { "words": ["SUN", "RAIN", "FROST", "OCEAN", "CANYON", "ISLAND", "BOULDER", "ICEBERG", "TORNADO", "LIGHTNING"] },
+        { "words": ["OAK", "LEAF", "BEACH", "EARTH", "FLOWER", "JUNGLE", "HABITAT", "REDWOOD", "VOLCANO", "AVALANCHE"] },
+        { "words": ["FOG", "SNOW", "CREEK", "FIELD", "GARDEN", "MEADOW", "BLOSSOM", "MINERAL", "MONSOON", "ECOSYSTEM"] },
+        { "words": ["ICE", "MOON", "RIVER", "PLANT", "STREAM", "SAVANNA", "HORIZON", "THUNDER", "WEATHER", "LIMESTONE"] }
+      ]
+    },
+    {
+      "name": "Pirates",
+      "icon": "🏴‍☠️",
+      "theme_color": [0.55, 0.25, 0.1],
+      "unlock_cost": 200,
+      "levels": [
+        { "words": ["MAP", "SEA", "BAY", "GUN", "OAR", "RUM", "BOW", "JAR", "KEY", "LOG"] },
+        { "words": ["GOLD", "SHIP", "FLAG", "CREW", "DECK", "HELM", "HOOK", "LOOT", "MAST", "SAIL"] },
+        { "words": ["CHEST", "CORAL", "OCEAN", "PLANK", "SKULL", "STORM", "SWORD", "JOLLY", "COINS", "BEACH"] },
+        { "words": ["ANCHOR", "BARREL", "CANNON", "DAGGER", "ISLAND", "PARROT", "PIRATE", "SAILOR", "STOLEN", "VOYAGE"] },
+        { "words": ["CAPTAIN", "COMPASS", "FORTUNE", "GALLEON", "LOOKOUT", "MUTINY", "PLUNDER", "SMUGGLE", "TORPEDO", "TRINKET"] },
+        { "words": ["MAP", "GOLD", "CHEST", "ANCHOR", "CAPTAIN", "COMPASS", "PIRATE", "CANNON", "FORTUNE", "TREASURE"] },
+        { "words": ["SEA", "SHIP", "SKULL", "BARREL", "LOOKOUT", "GALLEON", "PARROT", "PLUNDER", "SMUGGLE", "SHIPWRECK"] },
+        { "words": ["RUM", "SAIL", "SWORD", "DAGGER", "FORTUNE", "TRINKET", "BUCCANEER", "SAILOR", "MUTINY", "MAROONED"] },
+        { "words": ["BAY", "LOOT", "OCEAN", "ISLAND", "TORPEDO", "PLUNDER", "CAPTAIN", "COMPASS", "SMUGGLE", "ADVENTURE"] },
+        { "words": ["KEY", "FLAG", "STORM", "PIRATE", "CANNON", "GALLEON", "LOOKOUT", "TREASURE", "SHIPWRECK", "BUCCANEER"] }
+      ]
+    },
+    {
+      "name": "Space",
+      "icon": "🚀",
+      "theme_color": [0.3, 0.2, 0.7],
+      "unlock_cost": 200,
+      "levels": [
+        { "words": ["SUN", "SKY", "GAS", "ARC", "RAY", "ORB", "ION", "JET", "LAB", "RED"] },
+        { "words": ["MARS", "MOON", "STAR", "VOID", "BEAM", "DUST", "FUEL", "GLOW", "IRON", "RING"] },
+        { "words": ["COMET", "EARTH", "FLARE", "LUNAR", "ORBIT", "PHASE", "PLUTO", "PROBE", "SOLAR", "VENUS"] },
+        { "words": ["COSMOS", "GALAXY", "LAUNCH", "METEOR", "NEBULA", "PLANET", "ROCKET", "SATURN", "URANUS", "ZODIAC"] },
+        { "words": ["ANTENNA", "CAPSULE", "ECLIPSE", "GRAVITY", "JUPITER", "MERCURY", "NEPTUNE", "SHUTTLE", "STATION", "SUNSPOT"] },
+        { "words": ["SUN", "STAR", "COMET", "GALAXY", "CAPSULE", "ANTENNA", "ECLIPSE", "GRAVITY", "ASTEROID", "TELESCOPE"] },
+        { "words": ["MARS", "LUNAR", "ORBIT", "LAUNCH", "MERCURY", "JUPITER", "NEPTUNE", "SHUTTLE", "SPACEMAN", "SATELLITE"] },
+        { "words": ["MOON", "EARTH", "SOLAR", "COSMOS", "SATURN", "STATION", "SUNSPOT", "UNIVERSE", "MILKYWAY", "ASTRONAUT"] },
+        { "words": ["RAY", "BEAM", "PLUTO", "VENUS", "METEOR", "NEBULA", "ROCKET", "URANUS", "STARSHIP", "SUPERNOVA"] },
+        { "words": ["GAS", "RING", "FLARE", "PHASE", "PLANET", "ZODIAC", "CAPSULE", "GRAVITY", "ASTEROID", "TELESCOPE"] }
+      ]
+    },
+    {
+      "name": "Music",
+      "icon": "🎵",
+      "theme_color": [0.8, 0.2, 0.5],
+      "unlock_cost": 150,
+      "levels": [
+        { "words": ["AMP", "BAR", "HIT", "HUM", "JAM", "KEY", "MIX", "POP", "RAP", "SAX"] },
+        { "words": ["BAND", "BASS", "BEAT", "DRUM", "HARP", "JAZZ", "NOTE", "ROCK", "SONG", "TUNE"] },
+        { "words": ["BANJO", "CELLO", "CHORD", "DANCE", "FLUTE", "LYRIC", "OPERA", "PIANO", "TEMPO", "VOCAL"] },
+        { "words": ["CHORUS", "CYMBAL", "FIDDLE", "GUITAR", "MELODY", "RECORD", "REGGAE", "RHYTHM", "SINGER", "STEREO"] },
+        { "words": ["BAGPIPE", "CLARINET", "CONCERT", "HARMONY", "KARAOKE", "MAESTRO", "TRUMPET", "WHISTLE", "COMPOSER", "SYMPHONY"] },
+        { "words": ["SAX", "DRUM", "CHORD", "GUITAR", "CLARINET", "TRUMPET", "CONCERT", "HARMONY", "SYMPHONY", "XYLOPHONE"] },
+        { "words": ["HIT", "JAZZ", "PIANO", "MELODY", "RECORD", "BAGPIPE", "MAESTRO", "WHISTLE", "COMPOSER", "ORCHESTRA"] },
+        { "words": ["POP", "BEAT", "CELLO", "OPERA", "CYMBAL", "REGGAE", "KARAOKE", "DRUMMER", "ACOUSTIC", "BARITONE"] },
+        { "words": ["RAP", "SONG", "BANJO", "DANCE", "FIDDLE", "RHYTHM", "SINGER", "TRUMPET", "MOVEMENT", "CRESCENDO"] },
+        { "words": ["KEY", "TUNE", "FLUTE", "LYRIC", "CHORUS", "STEREO", "CONCERT", "HARMONY", "MANDOLIN", "TROMBONE"] }
       ]
     }
   ]
